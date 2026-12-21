@@ -1,6 +1,6 @@
 #import "lib.typ": scene
 
-// Compile with Typst 0.15.1 or newer. Both breaks use the same setting.
+// Compile with Typst 0.15.0 or newer. Both breaks use the same setting.
 #set document(title: "The Bell at Low Water", author: "Edamame Makers")
 #set page(
   width: 260pt, height: 369pt,

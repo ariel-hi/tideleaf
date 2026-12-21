@@ -6,7 +6,7 @@ Tideleaf keeps a scene break with the paragraph it introduces. Halfway down a pa
 
 ## Try it
 
-[Download the working example](https://github.com/ariel-hi/tideleaf/releases/download/v0.1.0/tideleaf-0.1.0.zip) or [read the two-page PDF](https://github.com/ariel-hi/tideleaf/releases/download/v0.1.0/the-bell-at-low-water.pdf). Unzip the files together. Run `typst compile story.typ` with Typst 0.15.1 or later. No downloads are needed during compilation.
+[Download the working example](https://github.com/ariel-hi/tideleaf/releases/download/v0.1.0/tideleaf-0.1.0.zip) or [read the two-page PDF](https://github.com/ariel-hi/tideleaf/releases/download/v0.1.0/the-bell-at-low-water.pdf). Unzip the files together. Run `typst compile story.typ` with Typst 0.15.0 or later. No downloads are needed during compilation.
 
 For your own project, keep `lib.typ` and the `marks` folder beside your document.
 
