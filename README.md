@@ -64,7 +64,33 @@ All arguments to `scene` are named.
 | `gap` | `0.35em` | Nonnegative space above and below the box. Normal block spacing rules apply. |
 | `alt` | `"Scene break"` | Short description for tagged PDF. Set this in the language of your story. |
 
-To use a different design, put an SVG beside your story and pass `mark: read("briar.svg", encoding: none)`. You can try the [Briar ornament from CopySprig](https://copysprig.com/dividers/#scene-breaks) by choosing Briar and saving the SVG. Those optional downloads have their own usage terms. The three drawings bundled here are original to Tideleaf.
+## Try an SVG at a page turn
+
+This example uses the same flower twice. The first break leaves a gap. The second puts a flower above the first line on page two.
+
+1. In [CopySprig’s scene break picker](https://copysprig.com/dividers/#scene-breaks), choose **Briar** and **Save SVG**.
+2. Put `briar.svg` and the following file, `garden.typ`, beside `lib.typ` in the unzipped example folder.
+3. Run `typst compile garden.typ` and open `garden.pdf`.
+
+```typ
+#import "lib.typ": scene
+#let flower = scene.with(mark: read("briar.svg", encoding: none))
+
+The gate had rusted shut.
+
+#flower()
+
+In April a green shoot slipped through the keyhole.
+
+#pagebreak()
+#flower()
+
+By June the whole village smelled of roses.
+```
+
+I put the page break before the second `#flower()` so you can see both cases in a short proof. In a manuscript, let the paragraphs flow naturally. To show both flowers, add `mode: "always"` inside `scene.with(...)`.
+
+You can swap in `north-star.svg`, `moonrise.svg` or `deco.svg` by saving that design and changing the filename in `read`. The optional CopySprig downloads have their own usage terms. The three drawings bundled here are original to Tideleaf.
 
 ## Layout and access
 
@@ -72,4 +98,4 @@ Use one break between two normal paragraphs. A nonbreaking block stays with the 
 
 Hard page breaks immediately after a scene break, oversized content, floats and nested containers can interrupt this layout. Check a proof in the intended page size. A custom paragraph rule that indents every paragraph with `all: true` still applies.
 
-Made by Edamame Makers, the team behind CopySprig, with AI assistance. Released under the [MIT license](LICENSE).
+I’m Ariel from CopySprig. I built Tideleaf with AI assistance. Released under the [MIT license](LICENSE).
